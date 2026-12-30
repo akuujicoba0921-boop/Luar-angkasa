@@ -1,0 +1,75 @@
+# GALAXY STRIKE: INFINITY
+# Main game configuration
+# Version: 0.3
+
+game:
+  title: "GALAXY STRIKE: INFINITY"
+  version: "0.3"
+  genre: "2D top-down space shooter"
+  orientation: "landscape"
+  rendering: "HD"
+
+gameplay:
+  difficulty: "very_hard"
+  shooting_mode: "manual"
+  auto_aim: false
+  virtual_joystick: true
+  pause_enabled: true
+
+player:
+  starting_credits: 0
+  starting_ship: "rookie_falcon"
+  starting_lives: 3
+  starting_shield: 100
+  starting_energy: 100
+
+progression:
+  unlock_methods:
+    - "coins"
+    - "missions"
+    - "achievements"
+  currencies:
+    - id: "galaxy_credits"
+      display_name: "Galaxy Credits"
+    - id: "quantum_shards"
+      display_name: "Quantum Shards"
+  ranks:
+    - "C"
+    - "B"
+    - "A"
+    - "S"
+    - "SS"
+    - "SSS"
+
+controls:
+  movement: "virtual_joystick"
+  fire: "manual_button"
+  special_weapon: "manual_button"
+  dash: "manual_button"
+  pause: "pause_button"
+
+audio:
+  music_enabled: true
+  sound_effects_enabled: true
+  master_volume: 0.8
+  music_volume: 0.65
+  sfx_volume: 0.85
+
+content:
+  enemy_codex_enabled: true
+  enemy_sprite_count: 20
+  sector_background_count: 5
+  sound_effect_count: 6
+
+save_data:
+  storage: "local"
+  autosave: true
+
+# Future expansion ideas; these are not necessarily implemented yet.
+planned_features:
+  - "boss_phase_system"
+  - "weapon_fusion"
+  - "ship_mastery"
+  - "secret_stages"
+  - "advanced_enemy_ai"
+￼Enter
